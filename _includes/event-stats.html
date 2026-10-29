@@ -24,10 +24,8 @@
 {%- assign trail_km = total_distance | divided_by: 1000.0 | round: 1 -%}
 
 {%- assign visitors = 0 -%}
-{%- for year in site.data.impact.twin_peaks.years -%}
-  {%- if year.visitors -%}
-    {%- assign visitors = visitors | plus: year.visitors -%}
-  {%- endif -%}
+{%- for year in site.data.impact.visitors['twin-peaks'].years -%}
+  {%- assign visitors = visitors | plus: year.total -%}
 {%- endfor -%}
 {%- assign visitor_thousands = visitors | divided_by: 1000 -%}
 

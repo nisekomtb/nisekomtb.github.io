@@ -343,6 +343,11 @@ This is an enormous advantage that most organizations pay heavily for. Combined 
 
 ### Rider Visits (Priority #3)
 
+> **Correction (Oct 2026):** every visitor figure in this doc is double-counted. The counters
+> log riders in and out, and these numbers were never halved. Corrected totals: 3,872 (2024),
+> 5,974 (2025, +54%), 5,676 (2026, to 29 Oct), 15,522 cumulative. The source of truth is
+> `visitors.twin-peaks` in `_data/impact.yml`. Do not reuse the figures below in copy.
+
 **Baseline data from trail counters (Yamada Shrine Entrance = total unique park entries):**
 
 | Month | 2024 | 2025 | YoY Change |

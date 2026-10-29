@@ -2,27 +2,40 @@ visitors:
   twin-peaks:
     label: Twin Peaks Bike Park
     label_ja: ツインピークスバイクパーク
+    # Rider visits per month from the main trail counter. The counters record
+    # every pass, so a ride (in and back out) counts twice: figures are halved.
+    # 2024-2025: (IN + OUT) / 2. 2026: two counters, higher count each hour, / 2.
+    # Jul 2025: 7-14 Jul unexplained high counts replaced with typical summer
+    # daily values (recorded: 5,344). Partial months: Jun 2024 from 7 Jun,
+    # May 2025 from 30 May, May 2026 from 20 May, Oct 2026 to 29 Oct.
+    # `total` is the sum of `months`; keep them in step.
     years:
       - year: 2024
-        total: 7747
+        total: 3872
         months:
-          june: 1878
-          july: 1663
-          august: 985
-          september: 2106
-          october: 1115
+          june: 939
+          july: 831
+          august: 492
+          september: 1053
+          october: 557
       - year: 2025
-        total: 11500
+        total: 5974
         months:
-          june: 2911
-          july: 2500
-          august: 1997
-          september: 2530
-          october: 1568
+          may: 139
+          june: 1455
+          july: 1333
+          august: 998
+          september: 1265
+          october: 784
       - year: 2026
-        total: 419
+        total: 5676
         months:
-          may: 419
+          may: 458
+          june: 1506
+          july: 964
+          august: 1347
+          september: 942
+          october: 459
 
 trails:
   # Cumulative km of open trail at end of each year.
@@ -48,10 +61,10 @@ twin_peaks:
       trail_km: 10.43
     - year: 2024
       trail_km: 13.83
-      visitors: 7747
+      visitors: 3872
     - year: 2025
       trail_km: 17.82
-      visitors: 11500
+      visitors: 5974
 
 funding:
   # FY2022-FY2025 figures from the NAMBA transparency dashboard.

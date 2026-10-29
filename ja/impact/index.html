@@ -1,7 +1,7 @@
 ---
 title: NAMBAの実績
 subtitle: トレイルネットワーク、資金、成長
-description: NAMBAの実績：11,500人以上の来場者、25km以上のトレイル、資金調達成功率100%。無報酬の理事会が日本最大の無料公開MTBネットワークを構築。
+description: NAMBAの実績：累計15,500人以上の来場者、25km以上のトレイル、資金調達成功率100%。無報酬の理事会が日本最大の無料公開MTBネットワークを構築。
 masthead:
   img: /assets/images/bg/bg-header-impact.jpg
 og:
@@ -40,13 +40,6 @@ og:
     flex: 1 1 350px;
     max-width: 450px;
   }
-  .chart-row.chart-row-wide {
-    gap: 20px;
-  }
-  .chart-row.chart-row-wide .chart-container {
-    flex: 1 1 420px;
-    max-width: 600px;
-  }
   .funding-stat { margin-bottom: 30px; }
   .funding-stat h4 { color: var(--color-accent); margin-bottom: 5px; }
 
@@ -55,6 +48,7 @@ og:
   .chart-glossary dt:first-child { margin-top: 0; }
   .chart-glossary dd { margin: 4px 0 0 0; color: #cccccc; }
   .chart-row { align-items: flex-start; }
+  .chart-note { max-width: 800px; margin: 16px auto 0 auto; font-size: 85%; line-height: 1.5; color: #aaaaaa; text-align: center; padding: 0 8px; }
 </style>
 
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4/dist/chart.umd.min.js"></script>
@@ -68,7 +62,7 @@ og:
       "@id": "https://namba.ngo/ja/impact/#webpage",
       "url": "https://namba.ngo/ja/impact/",
       "name": "NAMBAの実績: トレイルネットワーク、資金、成長",
-      "description": "NAMBAの実績：11,500人以上の来場者、25km以上のトレイル、資金調達成功率100%。無報酬の理事会が日本最大の無料公開MTBネットワークを構築。",
+      "description": "NAMBAの実績：累計15,500人以上の来場者、25km以上のトレイル、資金調達成功率100%。無報酬の理事会が日本最大の無料公開MTBネットワークを構築。",
       "inLanguage": "ja",
       "primaryImageOfPage": "https://namba.ngo/assets/images/bg/bg-header-impact.jpg",
       "about": { "@id": "https://namba.ngo/#organization" },
@@ -102,7 +96,7 @@ og:
         <div class="col col-12 col-md-6 col-lg-4">
           <div class="features-item ja-animate" data-animation="move-from-bottom" data-delay="400">
             <div class="stat-card">
-              <div class="stat-number">19,000+</div>
+              <div class="stat-number">15,500+</div>
               <div class="stat-label">ツインピークス来場者数（2024年以降）</div>
             </div>
           </div>
@@ -156,12 +150,13 @@ og:
         class="features-desc ja-animate"
         data-animation="move-from-bottom"
         data-delay="400">
-        <p class="section-lede">2024年の7,750人から2025年の11,500人へ。前年比約48%の成長。</p>
+        <p class="section-lede">2024年6月の<wbr>計測開始から、<wbr>来場者数は<wbr>累計15,500人を<wbr>超えました。<wbr>営業期間は<wbr>5月から<wbr>10月です。</p>
       </div>
     </div>
     <div class="chart-container ja-animate" data-animation="move-from-bottom" data-delay="600">
       <canvas id="chart-visitors"></canvas>
     </div>
+    <p class="chart-note">パーク入口の<wbr>カウンターで、<wbr>バイクパークへの<wbr>来場を<wbr>1回ずつ<wbr>計測しています。</p>
 
   </div>
 
@@ -174,13 +169,8 @@ og:
         data-animation="move-from-bottom"
         data-delay="200">トレイルネットワークの成長</h2>
     </div>
-    <div class="chart-row chart-row-wide ja-animate" data-animation="move-from-bottom" data-delay="400">
-      <div class="chart-container">
-        <canvas id="chart-twin-peaks"></canvas>
-      </div>
-      <div class="chart-container">
-        <canvas id="chart-trails"></canvas>
-      </div>
+    <div class="chart-container ja-animate" data-animation="move-from-bottom" data-delay="400">
+      <canvas id="chart-trails"></canvas>
     </div>
 
   </div>
@@ -286,16 +276,16 @@ og:
         <div class="journey-nub"></div>
         <div class="journey-card">
           <div class="journey-year">2024</div>
-          <div class="journey-head">7,750人来訪・¥70M調達</div>
-          <p class="journey-desc">2つの<wbr>リゾートで<wbr>合計7kmの<wbr>新トレイル：<wbr>グランヒラフに<wbr>3.6km、<wbr>ツインピークスに<wbr>3.4km<wbr>（初の<wbr>ダブルブラック「Taki Tech」を<wbr>含む）。<wbr>ツインピークスに<wbr>7,750人が<wbr>来訪。<wbr>Dirty Damesが<wbr>オープニングライドで<wbr>30人以上の<wbr>女性ライダーを<wbr>集めて<wbr>始動。<wbr>¥69.6Mを<wbr>調達、<wbr>前年比141%増。</p>
+          <div class="journey-head">3,872人来訪・¥70M調達</div>
+          <p class="journey-desc">2つの<wbr>リゾートで<wbr>合計7kmの<wbr>新トレイル：<wbr>グランヒラフに<wbr>3.6km、<wbr>ツインピークスに<wbr>3.4km<wbr>（初の<wbr>ダブルブラック「Taki Tech」を<wbr>含む）。<wbr>ツインピークスに<wbr>3,872人が<wbr>来訪。<wbr>Dirty Damesが<wbr>オープニングライドで<wbr>30人以上の<wbr>女性ライダーを<wbr>集めて<wbr>始動。<wbr>¥69.6Mを<wbr>調達、<wbr>前年比141%増。</p>
         </div>
       </div>
 
       <div class="journey-row left ja-animate" data-animation="move-from-left" data-delay="600">
         <div class="journey-card">
           <div class="journey-year">2025</div>
-          <div class="journey-head">11,500人来訪・¥86M調達</div>
-          <p class="journey-desc">来場者11,500人、<wbr>前年比48%増。<wbr>ツインピークス初の<wbr>ジャンプラインと<wbr>ホットラップ用の<wbr>クライムトレイルが<wbr>オープン。<wbr>HANAZONOに<wbr>最初の<wbr>1.5kmを<wbr>建設。<wbr>単年で<wbr>¥86Mを<wbr>調達。</p>
+          <div class="journey-head">5,974人来訪・¥86M調達</div>
+          <p class="journey-desc">来場者5,974人、<wbr>前年比54%増。<wbr>ツインピークス初の<wbr>ジャンプラインと<wbr>ホットラップ用の<wbr>クライムトレイルが<wbr>オープン。<wbr>HANAZONOに<wbr>最初の<wbr>1.5kmを<wbr>建設。<wbr>単年で<wbr>¥86Mを<wbr>調達。</p>
         </div>
         <div class="journey-nub"></div>
       </div>
@@ -369,46 +359,74 @@ og:
   const incomeKeys = ['local_partnerships', 'industry_sponsors', 'grants_subsidies', 'community_fund'];
   const allocationKeys = ['trail_construction', 'trail_maintenance_operation', 'marketing_events', 'admin_other'];
 
-  // --- Visitors line chart ---
+  // --- Cumulative visits line chart ---
+  // One running total across every season. The park is closed November to
+  // April, so those months are left out and each season follows straight on.
   const tpData = impactData.visitors['twin-peaks'];
-  const monthLabels = ['6月', '7月', '8月', '9月', '10月'];
-  const monthKeys = ['june', 'july', 'august', 'september', 'october'];
+  const monthKeys = ['may', 'june', 'july', 'august', 'september', 'october'];
+  const monthNames = ['5月', '6月', '7月', '8月', '9月', '10月'];
+  var visitLabels = [], visitTitles = [], visitMonthly = [], visitTotals = [];
+  var runningTotal = 0;
 
-  const visitorDatasets = tpData.years.map(function(yearData, i) {
-    var lineColour = i === 0 ? colours.grey : colours.accent;
-    var fillColour = i === 0 ? 'rgba(102,102,102,0.1)' : colours.accentLight;
-    return {
-      label: yearData.year.toString(),
-      data: monthKeys.map(function(m) { return yearData.months[m]; }),
-      borderColor: lineColour,
-      backgroundColor: fillColour,
-      fill: true,
-      tension: 0.3,
-      pointRadius: 5,
-      pointHoverRadius: 8,
-      borderWidth: 3
-    };
+  tpData.years.forEach(function(yearData) {
+    var seasonStart = true;
+    monthKeys.forEach(function(m, i) {
+      var count = yearData.months[m];
+      if (count == null) return;
+      runningTotal += count;
+      // Two-line tick (month over year) on the first month of each season
+      visitLabels.push(seasonStart ? [monthNames[i], yearData.year + '年'] : monthNames[i]);
+      visitTitles.push(yearData.year + '年' + monthNames[i]);
+      visitMonthly.push(count);
+      visitTotals.push(runningTotal);
+      seasonStart = false;
+    });
   });
 
   new Chart(document.getElementById('chart-visitors'), {
     type: 'line',
     data: {
-      labels: monthLabels,
-      datasets: visitorDatasets
+      labels: visitLabels,
+      datasets: [{
+        label: '2024年6月からの累計来場者数',
+        data: visitTotals,
+        borderColor: colours.accent,
+        backgroundColor: colours.accentLight,
+        fill: true,
+        tension: 0.3,
+        pointRadius: 4,
+        pointHoverRadius: 8,
+        borderWidth: 3
+      }]
     },
     options: {
       responsive: true,
       plugins: {
-        legend: { position: 'top' },
+        legend: { display: false },
         tooltip: {
           callbacks: {
+            title: function(items) { return visitTitles[items[0].dataIndex]; },
             label: function(ctx) {
-              return ctx.dataset.label + ': ' + ctx.parsed.y.toLocaleString() + '人';
+              return '累計: ' + ctx.parsed.y.toLocaleString() + '人';
+            },
+            afterLabel: function(ctx) {
+              return '当月: +' + visitMonthly[ctx.dataIndex].toLocaleString() + '人';
             }
           }
         }
       },
       scales: {
+        x: {
+          ticks: {
+            autoSkip: false,
+            maxRotation: 0,
+            // Phones: label only the first month of each season (month + year)
+            callback: function(value) {
+              var label = this.getLabelForValue(value);
+              return this.chart.width < 500 && !Array.isArray(label) ? '' : label;
+            }
+          }
+        },
         y: {
           beginAtZero: true,
           ticks: {
@@ -477,112 +495,6 @@ og:
           ticks: {
             callback: function(value) { return value + ' km'; }
           }
-        }
-      }
-    }
-  });
-
-  // --- Twin Peaks trail + visitors mixed chart ---
-  var tpGrowth = impactData.twin_peaks.years;
-  var tpgYears = tpGrowth.map(function(t) { return t.year; });
-  var tpgTrailKm = tpGrowth.map(function(t) { return t.trail_km; });
-  var tpgVisitors = tpGrowth.map(function(t) { return t.visitors == null ? null : t.visitors; });
-
-  // Plugin: extend the trail line's filled area from the first data point
-  // down to the chart's bottom-left corner, so it visually starts from origin.
-  var fillToOrigin = {
-    id: 'fillToOrigin',
-    beforeDatasetsDraw: function(chart) {
-      var lineIndex = chart.data.datasets.findIndex(function(d) { return d.type === 'line'; });
-      if (lineIndex === -1) return;
-      var lineDataset = chart.data.datasets[lineIndex];
-      var meta = chart.getDatasetMeta(lineIndex);
-      if (!meta.data.length) return;
-      var firstPoint = meta.data[0];
-      var area = chart.chartArea;
-      var ctx = chart.ctx;
-      ctx.save();
-      ctx.beginPath();
-      ctx.moveTo(area.left, area.bottom);
-      ctx.lineTo(firstPoint.x, area.bottom);
-      ctx.lineTo(firstPoint.x, firstPoint.y);
-      ctx.closePath();
-      ctx.fillStyle = lineDataset.backgroundColor;
-      ctx.fill();
-      ctx.beginPath();
-      ctx.moveTo(area.left, area.bottom);
-      ctx.lineTo(firstPoint.x, firstPoint.y);
-      ctx.strokeStyle = lineDataset.borderColor;
-      ctx.lineWidth = lineDataset.borderWidth || 3;
-      ctx.stroke();
-      ctx.restore();
-    }
-  };
-
-  new Chart(document.getElementById('chart-twin-peaks'), {
-    type: 'bar',
-    plugins: [fillToOrigin],
-    data: {
-      labels: tpgYears,
-      datasets: [
-        {
-          type: 'bar',
-          label: 'ツインピークス来場者',
-          data: tpgVisitors,
-          backgroundColor: colours.accentLight,
-          borderColor: colours.accent,
-          borderWidth: 1,
-          yAxisID: 'y2',
-          order: 2
-        },
-        {
-          type: 'line',
-          label: 'ツインピークストレイル',
-          data: tpgTrailKm,
-          borderColor: colours.primary,
-          backgroundColor: colours.primaryLight,
-          fill: true,
-          tension: 0.3,
-          pointRadius: 5,
-          pointHoverRadius: 8,
-          borderWidth: 3,
-          yAxisID: 'y',
-          order: 1
-        }
-      ]
-    },
-    options: {
-      responsive: true,
-      plugins: {
-        title: {
-          display: true,
-          text: 'つくれば、人は集まる',
-          font: { size: 14, weight: '600' },
-          padding: { bottom: 10 }
-        },
-        legend: { position: 'top' },
-        tooltip: {
-          callbacks: {
-            label: function(ctx) {
-              if (ctx.dataset.yAxisID === 'y') {
-                return ctx.dataset.label + ': ' + ctx.parsed.y + ' km';
-              }
-              return ctx.dataset.label + ': ' + ctx.parsed.y.toLocaleString() + '人';
-            }
-          }
-        }
-      },
-      scales: {
-        y: {
-          beginAtZero: true,
-          position: 'left',
-          ticks: { callback: function(value) { return value + ' km'; } }
-        },
-        y2: {
-          beginAtZero: true,
-          position: 'right',
-          grid: { drawOnChartArea: false },
-          ticks: { callback: function(value) { return value.toLocaleString(); } }
         }
       }
     }
