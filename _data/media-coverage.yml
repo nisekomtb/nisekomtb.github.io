@@ -13,6 +13,21 @@
 # Deliberately-skipped URLs live in _data/media-coverage-ignored.yml; check
 # it before adding an item that may have been seen and rejected before.
 
+- slug: freehub-secret-society
+  date: 2026-11-16
+  type: article
+  source: freehub
+  sourceName: Freehub Magazine
+  thumb: /assets/images/media-coverage/2026/freehub-secret-society/thumb.jpg
+  title:
+    en: "Secret Society: Japanese Mountain Bike Culture Thrives Behind the Scenes"
+    ja: "シークレット・ソサエティ：<wbr>舞台裏で<wbr>育つ<wbr>日本の<wbr>マウンテンバイク文化"
+  quote:
+    en: "There, the Niseko Area Mountain Bike Association (NAMBA), which started in 2021, is taking a more North American approach by using a not-for-profit volunteer trail organization as its framework."
+    ja: "2021年に<wbr>発足した<wbr>ニセコエリアマウンテンバイク協会<wbr>（NAMBA）は、<wbr>非営利の<wbr>ボランティアに<wbr>よる<wbr>トレイル組織を<wbr>枠組みと<wbr>する、<wbr>より<wbr>北米的な<wbr>アプローチを<wbr>取っている。"
+  url:
+    en: https://freehub.com/features/secret-society
+
 - slug: powderlife-twin-peaks-turning-three
   date: 2026-09-10
   type: article
