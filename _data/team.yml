@@ -9,7 +9,7 @@
 # (computed as team entries minus anyone with namba_role: Auditor). But Jekyll does
 # NOT run Liquid in YAML front matter, so the static `description:` fields on
 # team/index.html and ja/team/index.html (which feed the meta/OG/Twitter tags) must
-# be updated BY HAND. Current count: 23 (24 entries minus 1 Auditor).
+# be updated BY HAND. Current count: 24 (25 entries minus 1 Auditor).
 
 - image: /assets/images/team/paulw.jpg
   slug: paul-wright
@@ -289,6 +289,16 @@
     name: 土井 光子
     namba_role: 理事
     title: フード＆ビバレッジ マネージャー
+
+- image: /assets/images/team/shigeru.jpg
+  slug: shigeru-uehara
+  name: Shigeru Uehara
+  namba_role: Director
+  title: Niseko Home Design Owner / Architect
+  ja:
+    name: 上原 茂
+    namba_role: 理事
+    title: 一級建築士事務所 NISEKO HOME DESIGN 代表／建築士
 
 # - image: /assets/images/team/yoshihito.jpg
 #   name: Yoshihito Tanaka
