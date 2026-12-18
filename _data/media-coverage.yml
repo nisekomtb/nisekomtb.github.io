@@ -13,6 +13,36 @@
 # Deliberately-skipped URLs live in _data/media-coverage-ignored.yml; check
 # it before adding an item that may have been seen and rejected before.
 
+- slug: sierra9th-niseko-mtb-parks
+  date: 2026-08-20
+  type: article
+  source: sierra9th
+  sourceName: えすないん
+  thumb: /assets/images/media-coverage/2026/sierra9th-niseko-mtb-parks/thumb.jpg
+  title:
+    en: "A Rider's Take on Niseko's MTB Parks"
+    ja: "ニセコの<wbr>MTBパークの<wbr>おはなし"
+  quote:
+    en: "Apart from the long, tough climb, which takes about 30 minutes, there's nothing to complain about. It's hard to believe a park this good is free. If you get the chance to come to Niseko, I can recommend it with confidence."
+    ja: "普通に<wbr>登って<wbr>30分<wbr>くらい<wbr>かかる<wbr>長くて<wbr>つらい<wbr>登り以外には<wbr>不満の<wbr>出ようもない、<wbr>無料とは<wbr>思えない<wbr>クオリティの<wbr>MTBパークに<wbr>なっている。<wbr>ニセコに<wbr>来る<wbr>機会が<wbr>あるなら<wbr>是非どうぞと<wbr>自信を<wbr>もって<wbr>勧められる。"
+  url:
+    ja: https://note.com/sierra_9th/n/n3c082eb8f434
+
+- slug: scmp-insiders-guide-niseko
+  date: 2025-05-06
+  type: article
+  source: scmp
+  sourceName: South China Morning Post
+  thumb: /assets/images/media-coverage/2025/scmp-insiders-guide-niseko/thumb.jpg
+  title:
+    en: "Insiders' guide to the summer - and winter - attractions of ski hub Niseko"
+    ja: "地元を<wbr>知る<wbr>人が<wbr>教える、<wbr>スキーの<wbr>聖地<wbr>ニセコの<wbr>夏と<wbr>冬の<wbr>楽しみ方"
+  quote:
+    en: "There's a group of 25 volunteers who have put together an incredible trail [the Twin Peaks Bike Park] that's connected to Grand Hirafu."
+    ja: "25人の<wbr>ボランティアが、<wbr>グラン・ヒラフに<wbr>つながる<wbr>素晴らしい<wbr>トレイル<wbr>（ツインピークス・バイクパーク）を<wbr>作り上げました。"
+  url:
+    en: https://www.scmp.com/postmag/travel/article/3308671/insiders-guide-summer-and-winter-attractions-ski-hub-niseko
+
 - slug: freehub-secret-society
   date: 2026-11-16
   type: article
